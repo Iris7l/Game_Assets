@@ -1,0 +1,10 @@
+CREDITS
+Hero: "Eric Rigged 001" by Renderpeople, CC BY 4.0 - https://sketchfab.com/3d-models/a46bc9f67aaa415bb4f3241eef900e7f
+  (features lightly resculpted, eyes and skin repainted, material rewritten, new animation applied, partly covered by clothing)
+Coat: "Leather Trench Coat Low Poly" by parkvisual, CC BY 4.0 - https://sketchfab.com/3d-models/c57d4ecfb52744bcb445725514ee76c1
+  (refitted, retextured as cloth, belt and buttons added)
+Hat: "Classic Fedora Hat", CC BY 4.0 - https://sketchfab.com/3d-models/f0e1a3f3cbc94b3187b618c325334bad  author: ghostmachinesing
+  (refitted, recoloured, ribbon added)
+Motion: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License - https://github.com/microsoft/Microsoft-Rocketbox
+Props and stone textures: Poly Haven, CC0 - https://polyhaven.com
+Engine: three.js, MIT License
