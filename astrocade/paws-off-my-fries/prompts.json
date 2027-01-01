@@ -1,0 +1,20 @@
+{
+ "audio/bark.mp3": {
+  "subtype": "effect",
+  "prompt": "One short funny grumpy bulldog woof! Immediate single bark, punchy cartoon foley, no ambience or music.",
+  "duration_secs": 1.53,
+  "loop": false
+ },
+ "audio/snore.mp3": {
+  "subtype": "effect",
+  "prompt": "A big sleepy dog making a gentle comical nasal breathing snore in and out, close up and warm, isolated, no words, no music.",
+  "duration_secs": 1.93,
+  "loop": false
+ },
+ "audio/bite.mp3": {
+  "subtype": "effect",
+  "prompt": "Close dry ASMR single bite into a crispy freshly fried french fry, immediate delicious short soft crunch, no chewing, no music.",
+  "duration_secs": 1.45,
+  "loop": false
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "images/cake.webp": {
+  "subtype": "object",
+  "prompt": "Huge gorgeous single slice of 3-layer strawberry shortcake with thick white whipped cream drips, vivid pink filling, golden sponge cake layers and plump glossy red strawberries on top. 3/4 view, delicious. NO plate.  Premium colorful animated film style 3D game icon with saturated contrasts, highlights, very clean silhouette. Isolated entire single subject centered filling a square transparent canvas, nothing cut off, no ground, no cast shadow, no text, no extra objects, no floating particles."
+ },
+ "images/car.webp": {
+  "subtype": "object",
+  "prompt": "One cute chunky red shiny toy-like sports car with enormous black tires and blue windows, no logos. Front three quarter isometric view.  Premium colorful animated film style 3D game icon with saturated contrasts, highlights, very clean silhouette. Isolated entire single subject centered filling a square transparent canvas, nothing cut off, no ground, no cast shadow, no text, no extra objects, no floating particles."
+ },
+ "images/house.webp": {
+  "subtype": "object",
+  "prompt": "A single iconic cute American suburban white house with red pitched roof, bright blue windows and golden yellow door, no ground. Straight-on front view.  Premium colorful animated film style 3D game icon with saturated contrasts, highlights, very clean silhouette. Isolated entire single subject centered filling a square transparent canvas, nothing cut off, no ground, no cast shadow, no text, no extra objects, no floating particles."
+ },
+ "images/earth.webp": {
+  "subtype": "object",
+  "prompt": "A single lush round blue and green planet Earth globe, Americas clearly visible with stylized wispy clouds and subtle shining rim. Perfect disk silhouette.  Premium colorful animated film style 3D game icon with saturated contrasts, highlights, very clean silhouette. Isolated entire single subject centered filling a square transparent canvas, nothing cut off, no ground, no cast shadow, no text, no extra objects, no floating particles."
+ },
+ "audio/munch.mp3": {
+  "subtype": "effect",
+  "prompt": "One satisfyingly crisp bite through a crunchy sugary wafer and soft cake, dry close ASMR sound effect. Immediate attack, isolated clean game foley, no voices, no music.",
+  "duration_secs": 1.7,
+  "loop": false
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "images/dragon.webp": {
+  "subtype": "character",
+  "prompt": "An adorable baby fire dragon emerging from a cracked pale golden glowing geode eggshell with tiny orange wings, smiling proudly with big sparkling cyan eyes, front facing, amber scales and butter yellow belly. Exuberant pose.  Premium colorful animated film style 3D game icon with saturated contrasts, highlights, very clean silhouette. Isolated entire single subject centered filling a square transparent canvas, nothing cut off, no ground, no cast shadow, no text, no extra objects, no floating particles."
+ },
+ "audio/boom.mp3": {
+  "subtype": "effect",
+  "prompt": "One powerful miniature cartoon explosion, rubble crackling and a short soft bass boom with sparkling debris. Immediate attack, isolated clean game foley, no voices, no music.",
+  "duration_secs": 1.62,
+  "loop": false
+ }
+}

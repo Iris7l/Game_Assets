@@ -1,0 +1,12 @@
+{
+ "images/dog.webp": {
+  "subtype": "character",
+  "prompt": "Single giant angry villain robotic bulldog HEAD made of chunky metallic purple rectangular plates, neon magenta glowing eyes under heavy angular brows, angular white teeth and large metal collar. Two cyber ears with pink glowing bolts. Chunky imposing symmetrical front view as a bullet hell boss, no body.  Premium colorful animated film style 3D game icon with saturated contrasts, highlights, very clean silhouette. Isolated entire single subject centered filling a square transparent canvas, nothing cut off, no ground, no cast shadow, no text, no extra objects, no floating particles."
+ },
+ "audio/zap.mp3": {
+  "subtype": "effect",
+  "prompt": "One punchy bright arcade laser cannon blast, quick electronic descending ricochet zing and a little impact. Immediate attack, isolated clean game foley, no voices, no music.",
+  "duration_secs": 2,
+  "loop": false
+ }
+}

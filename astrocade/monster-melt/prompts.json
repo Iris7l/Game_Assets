@@ -1,0 +1,8 @@
+{
+ "audio/steam.mp3": {
+  "subtype": "effect",
+  "prompt": "Hot burger patty hits a sizzling griddle, instant appetizing crackling and brief hiss, isolated food foley. No voices or music.",
+  "duration_secs": 1.16,
+  "loop": false
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "images/vanity_atlas_v2.webp": {
+  "subtype": "object",
+  "prompt": "A production-ready 4 by 4 sprite atlas for a premium cozy organizing puzzle game. EXACT evenly spaced 4 columns and 4 rows, 16 equally sized square cells, no border, no grid lines, no text or labels, no decorations, no cast shadow outside cell, fully transparent background. Each object centered within its own cell with at least 15% padding all around. Fixed orthographic TOP DOWN view, exquisite physically realistic product photography / pre-rendered 3D, natural soft warm light from upper left, cream rose sage brass palette. Row 1 left to right: closed rose lipstick tube vertical, square faceted rose glass perfume bottle with gold cap, long makeup brush vertical, circular rose-gold blush compact. Row 2: round pale green skin cream jar, pearl necklace arranged in a circle, gold diamond ring, slim leather strap wristwatch vertical. Row 3: pair of pearl drop earrings, gold bangle bracelet, small milk carton vertical, peach juice carton vertical. Row 4: shallow rectangular tray of blueberries and strawberries, egg carton with eggs, aluminum pastel soda can, shallow tray of sliced fruit. Exact cell placement is essential. All 16 objects separate; no scene."
+ },
+ "images/food_atlas_v2.webp": {
+  "subtype": "object",
+  "prompt": "Professional game sprite atlas, exactly 4 by 4 evenly spaced cells on a square canvas, transparent background, no lines or labels, one separate centered object per cell, 15% padding, no overlaps. True overhead orthographic photo-realistic miniature 3D objects, soft warm daylight upper left. Row 1: square rice portion in small bento dish; rectangular dish of salmon fillets; dish of green vegetables; petite square layer cake with berries. Row 2: single round pink macaron; round strawberry tart; golden croissant; closed cream notebook. Row 3: long sage pencil vertical; gold fountain pen vertical; roll of patterned washi tape; rectangular pink eraser. Row 4: closed pastel hardback book vertical; folded sage shirt; beige zip toiletry pouch; single cream sneaker. Clean premium product textures, no hands, no background."
+ },
+ "audio/glass_place_v2.mp3": {
+  "subtype": "effect",
+  "prompt": "One close-miked delicate realistic glass perfume bottle gently placed on felt-lined wooden tray, tiny clean glass tick followed by soft wood contact, short dry tactile ASMR, quiet room, no music, no voice, no reverb. One event near the beginning, silence afterward.",
+  "duration_secs": 1.39,
+  "loop": false
+ },
+ "audio/soft_place_v2.mp3": {
+  "subtype": "effect",
+  "prompt": "One close-miked satisfying soft fabric pouch set into a velvet-lined wooden drawer, gentle cloth rustle and soft low wooden tap, natural dry ASMR, one brief event near beginning, no music, no voice, silence afterwards.",
+  "duration_secs": 1.53,
+  "loop": false
+ },
+ "images/world_atlas_v2.webp": {
+  "subtype": "object",
+  "prompt": "Exact 3x3 square sprite atlas, 9 isolated separate objects, evenly sized cells, generous 16% transparent padding within each cell, no grid, no text, no background. Premium realistic miniature overhead 3D product render, warm soft upper-left lighting. Row 1: pink flower bouquet vertical, cream ceramic vase vertical, pink satin ribbon bow horizontal. Row 2: faceted purple crystal, lavender glass potion bottle vertical, golden crescent moon ornament. Row 3: gold five pointed star, antique brass key horizontal, miniature cream bed with sage blanket overhead. No overlapping cells. All nine objects clearly separated."
+ },
+ "images/room_atlas_v3.webp": {
+  "subtype": "object",
+  "prompt": "Exact 2x2 square sprite atlas of four separate miniature dollhouse assets, each centered in its equally sized quadrant with generous transparent padding. No grid no labels no background. True overhead premium realistic miniature 3D rendering, consistent soft warm lighting. Top left: small potted green houseplant; top right: brass and linen table lamp viewed from above at slight angle; bottom left: rectangular woven cream sage rug; bottom right: small elegant wooden bedside table. No overlap."
+ },
+ "audio/metal_place_v2.mp3": {
+  "subtype": "effect",
+  "prompt": "Single tiny gold ring placed gently in a velvet jewelry tray. Close-miked tactile ASMR, delicate metallic tick and short felt contact, one event at beginning, no music, no speech.",
+  "duration_secs": 1.86,
+  "loop": false
+ },
+ "audio/paper_place_v3.mp3": {
+  "subtype": "effect",
+  "prompt": "One close-miked real small hardback notebook gently placed on a wooden desk, soft paper rustle and gentle low wood knock, quiet dry satisfying ASMR, no music, no speech, one event at start.",
+  "duration_secs": 1.71,
+  "loop": false
+ },
+ "audio/food_place_v3.mp3": {
+  "subtype": "effect",
+  "prompt": "Single close-miked ceramic miniature food dish gently placed into a bento tray, soft ceramic tap and muted contact, natural dry ASMR, no voices, no music, one event at the beginning.",
+  "duration_secs": 0.52,
+  "loop": false
+ },
+ "audio/metal_place_v3.mp3": {
+  "subtype": "effect",
+  "prompt": "A single delicate real gold jewelry ring settling into a velvet jewelry tray, short bright subtle metal click and soft felt contact, intimate dry close-miked ASMR, no music or voice, one event at the start.",
+  "duration_secs": 1.92,
+  "loop": false
+ },
+ "audio/win_chime_v3.mp3": {
+  "subtype": "effect",
+  "prompt": "Short elegant cozy game completion sound, three soft ascending glass marimba notes with delicate bell sparkle and a gentle resolved tail, not loud, no voices, no background music, immediately starts.",
+  "duration_secs": 1.35,
+  "loop": false
+ },
+ "images/world_atlas_v3.webp": {
+  "subtype": "object",
+  "prompt": "Production sprite atlas, exactly 4 by 3 equal square cells, aspect 4:3. 12 separate miniature photorealistic objects directly overhead, centered with generous transparent padding, no grid lines, no background, no labels. Row 1: bouquet of pink flowers pointing down, cream ceramic vase, pink silk bow, purple faceted crystal. Row 2: magical glass potion bottle, golden crescent moon, golden star, antique brass key horizontal. Row 3: miniature cream bed with sage blanket top down, potted leafy plant top down, brass lamp top down, woven rectangular rug. Premium soft upper-left lighting, natural material textures. Strict grid placement, no overlap."
+ },
+ "images/tray_atlas_v3.webp": {
+  "subtype": "background",
+  "prompt": "A square texture atlas, exactly 4 columns by 3 rows of equal rectangular cells, 12 distinct top-down flat material textures, no objects, no text, no seams within each tile, exact grid. Row1: dusty blush velvet, warm walnut wood, deep emerald velvet, pale frosted glass. Row2: dark bamboo wood, ivory marble, natural pale oak, warm mahogany. Row3: cream woven luggage textile, mint linen, midnight violet velvet, pale warm white oak parquet. Premium realistic macro materials, soft diffuse illumination, subtle detail, no shadows, tile fills each cell."
+ },
+ "images/scene_vanity_v4.webp": {
+  "subtype": "background",
+  "prompt": "High-end photorealistic miniature casual game environment BACKGROUND, vertical portrait 9:16, perfectly straight overhead orthographic view, a luxurious blush velvet and light oak vanity drawer with tiny rose gold edge, warm ivory marble countertop, subtle linen and sunlight at extreme margins. Entire center from x 10%-90%, y 23%-60% must be a flat clear empty surface, no objects, no divider slots, no text, no logo, no hands. The game draws its own interactive tray there; decorative environment only around edges, subtle realistic material textures and contact shadows, soft upper-left daylight, premium editorial product photography, not cartoon. Lower third completely clear for draggable objects."
+ },
+ "images/scene_fridge_v4.webp": {
+  "subtype": "background",
+  "prompt": "High-end photorealistic miniature casual game environment BACKGROUND, vertical portrait 9:16, perfectly straight overhead orthographic view, a premium cream retro mini refrigerator open, empty chilled interior and glass shelves, pale aqua studio backdrop. Entire center from x 10%-90%, y 23%-60% must be a flat clear empty surface, no objects, no divider slots, no text, no logo, no hands. The game draws its own interactive tray there; decorative environment only around edges, subtle realistic material textures and contact shadows, soft upper-left daylight, premium editorial product photography, not cartoon. Lower third completely clear for draggable objects."
+ },
+ "images/scene_bento_v4.webp": {
+  "subtype": "background",
+  "prompt": "High-end photorealistic miniature casual game environment BACKGROUND, vertical portrait 9:16, perfectly straight overhead orthographic view, a beautiful empty Japanese rectangular lacquered bento box with light maple rim and soft cream linen table. Entire center from x 10%-90%, y 23%-60% must be a flat clear empty surface, no objects, no divider slots, no text, no logo, no hands. The game draws its own interactive tray there; decorative environment only around edges, subtle realistic material textures and contact shadows, soft upper-left daylight, premium editorial product photography, not cartoon. Lower third completely clear for draggable objects."
+ },
+ "images/scene_travel_v4.webp": {
+  "subtype": "background",
+  "prompt": "High-end photorealistic miniature casual game environment BACKGROUND, vertical portrait 9:16, perfectly straight overhead orthographic view, an empty open sage leather travel suitcase with fine cream fabric lining and brass zipper, softly lit bedroom table. Entire center from x 10%-90%, y 23%-60% must be a flat clear empty surface, no objects, no divider slots, no text, no logo, no hands. The game draws its own interactive tray there; decorative environment only around edges, subtle realistic material textures and contact shadows, soft upper-left daylight, premium editorial product photography, not cartoon. Lower third completely clear for draggable objects."
+ },
+ "images/scene_bakery_v4.webp": {
+  "subtype": "background",
+  "prompt": "High-end photorealistic miniature casual game environment BACKGROUND, vertical portrait 9:16, perfectly straight overhead orthographic view, an empty pastel pink patisserie display tray with ivory porcelain base, brass accents, cream cafe counter. Entire center from x 10%-90%, y 23%-60% must be a flat clear empty surface, no objects, no divider slots, no text, no logo, no hands. The game draws its own interactive tray there; decorative environment only around edges, subtle realistic material textures and contact shadows, soft upper-left daylight, premium editorial product photography, not cartoon. Lower third completely clear for draggable objects."
+ },
+ "images/scene_jewelry_v4.webp": {
+  "subtype": "background",
+  "prompt": "High-end photorealistic miniature casual game environment BACKGROUND, vertical portrait 9:16, perfectly straight overhead orthographic view, an empty luxury pale lavender velvet jewelry tray with rounded brass trim on a muted mauve table. Entire center from x 10%-90%, y 23%-60% must be a flat clear empty surface, no objects, no divider slots, no text, no logo, no hands. The game draws its own interactive tray there; decorative environment only around edges, subtle realistic material textures and contact shadows, soft upper-left daylight, premium editorial product photography, not cartoon. Lower third completely clear for draggable objects."
+ },
+ "images/scene_scent_v4.webp": {
+  "subtype": "background",
+  "prompt": "High-end photorealistic miniature casual game environment BACKGROUND, vertical portrait 9:16, perfectly straight overhead orthographic view, light walnut perfumery display cabinet on warm cream stone countertop with subtle brass trim. Entire center from x 10%-90%, y 23%-60% must be a flat clear empty surface, no interactive items, no divider slots, no text, no logo, no hands. The game draws its own interactive tray there; decorative environment only around edges, subtle realistic material textures and contact shadows, soft upper-left daylight, premium editorial product photography, not cartoon. Lower third completely clear for draggable objects."
+ },
+ "images/scene_desk_v4.webp": {
+  "subtype": "background",
+  "prompt": "High-end photorealistic miniature casual game environment BACKGROUND, vertical portrait 9:16, perfectly straight overhead orthographic view, a pristine sage green stationery organizer on pale oak desk with soft woven linen at edges. Entire center from x 10%-90%, y 23%-60% must be a flat clear empty surface, no interactive items, no divider slots, no text, no logo, no hands. The game draws its own interactive tray there; decorative environment only around edges, subtle realistic material textures and contact shadows, soft upper-left daylight, premium editorial product photography, not cartoon. Lower third completely clear for draggable objects."
+ },
+ "images/scene_library_v4.webp": {
+  "subtype": "background",
+  "prompt": "High-end photorealistic miniature casual game environment BACKGROUND, vertical portrait 9:16, perfectly straight overhead orthographic view, a warm walnut miniature bookcase seen from directly above, cream reading nook textures. Entire center from x 10%-90%, y 23%-60% must be a flat clear empty surface, no interactive items, no divider slots, no text, no logo, no hands. The game draws its own interactive tray there; decorative environment only around edges, subtle realistic material textures and contact shadows, soft upper-left daylight, premium editorial product photography, not cartoon. Lower third completely clear for draggable objects."
+ },
+ "images/scene_flower_v4.webp": {
+  "subtype": "background",
+  "prompt": "High-end photorealistic miniature casual game environment BACKGROUND, vertical portrait 9:16, perfectly straight overhead orthographic view, a pale green floral studio workbench with a few blurred petals at extreme edges only. Entire center from x 10%-90%, y 23%-60% must be a flat clear empty surface, no interactive items, no divider slots, no text, no logo, no hands. The game draws its own interactive tray there; decorative environment only around edges, subtle realistic material textures and contact shadows, soft upper-left daylight, premium editorial product photography, not cartoon. Lower third completely clear for draggable objects."
+ },
+ "images/scene_moon_v4.webp": {
+  "subtype": "background",
+  "prompt": "High-end photorealistic miniature casual game environment BACKGROUND, vertical portrait 9:16, perfectly straight overhead orthographic view, a refined lavender magical apothecary cabinet on velvet with antique gold trim and subtle moonlight. Entire center from x 10%-90%, y 23%-60% must be a flat clear empty surface, no interactive items, no divider slots, no text, no logo, no hands. The game draws its own interactive tray there; decorative environment only around edges, subtle realistic material textures and contact shadows, soft upper-left daylight, premium editorial product photography, not cartoon. Lower third completely clear for draggable objects."
+ },
+ "images/scene_room_v4.webp": {
+  "subtype": "background",
+  "prompt": "High-end photorealistic miniature casual game environment BACKGROUND, vertical portrait 9:16, perfectly straight overhead orthographic view, a tiny cozy bedroom viewed exactly overhead, empty cream oak floor space and subtle walls at edges. Entire center from x 10%-90%, y 23%-60% must be a flat clear empty surface, no interactive items, no divider slots, no text, no logo, no hands. The game draws its own interactive tray there; decorative environment only around edges, subtle realistic material textures and contact shadows, soft upper-left daylight, premium editorial product photography, not cartoon. Lower third completely clear for draggable objects."
+ },
+ "images/hero_perfume_v5.webp": {
+  "subtype": "object",
+  "prompt": "Single luxury rose tinted square faceted glass perfume bottle with champagne gold cap, exactly overhead orthographic view lying flat, transparent background, centered fully inside canvas, realistic studio product photography, warm upper-left light, subtle contact shadow, no text, high resolution."
+ },
+ "images/hero_lip_v5.webp": {
+  "subtype": "object",
+  "prompt": "One closed slender rose gold lipstick case, lying flat vertical orientation, straight overhead orthographic view, premium realistic brushed metal and rose enamel, isolated transparent background, soft warm upper-left light, no text."
+ },
+ "images/hero_brush_v5.webp": {
+  "subtype": "object",
+  "prompt": "One luxury long makeup brush lying flat vertically, soft brown natural bristles at top and champagne gold ferrule, ivory handle, overhead orthographic product photo, transparent background, no text."
+ },
+ "images/hero_compact_v5.webp": {
+  "subtype": "object",
+  "prompt": "One circular rose gold blush compact viewed straight overhead, closed, realistic reflective metal edge and blush enamel lid, transparent isolated background, soft warm upper-left studio light, no text."
+ },
+ "images/hero_jar_v5.webp": {
+  "subtype": "object",
+  "prompt": "One premium wide round sage green skin cream jar with cream lid, viewed directly overhead, realistic ceramic glass and satin lid, isolated on transparent background, no text, warm soft product photography."
+ },
+ "images/hero_tray_v5.webp": {
+  "subtype": "object",
+  "prompt": "Premium rectangular empty jewelry and makeup organizer tray, 4:3 landscape proportion, directly overhead orthographic view, light oak outer rim and pale blush velvet flat interior, NO dividers, no items, no text, centered fills 90 percent of image, transparent outside, exquisite realistic wood grain and velvet texture, warm upper-left daylight."
+ },
+ "audio/pick_cloth_v5.mp3": {
+  "subtype": "effect",
+  "prompt": "Soft close-miked fabric and fingertip brushing velvet as a tiny object is lifted, one short quiet tactile ASMR event, no voice music or reverb",
+  "duration_secs": 1.82,
+  "loop": false
+ },
+ "audio/snap_wood_v5.mp3": {
+  "subtype": "effect",
+  "prompt": "A precisely fitted wooden puzzle piece clicks gently into a felt lined wooden box, single warm satisfying dry tap, short ASMR, no voice music or reverb",
+  "duration_secs": 1.57,
+  "loop": false
+ },
+ "images/obj_ring_v6.webp": {
+  "subtype": "object",
+  "prompt": "Single isolated game object: single gold diamond ring viewed directly from above. Exact overhead orthographic view, realistic miniature luxury product photography, warm soft upper-left light, fine material texture, fully inside frame, transparent background, no text, no extra objects, no external cast shadow."
+ },
+ "images/obj_necklace_v6.webp": {
+  "subtype": "object",
+  "prompt": "Single isolated game object: one elegant pearl necklace arranged in a circle. Exact overhead orthographic view, realistic miniature luxury product photography, warm soft upper-left light, fine material texture, fully inside frame, transparent background, no text, no extra objects, no external cast shadow."
+ },
+ "images/obj_watch_v6.webp": {
+  "subtype": "object",
+  "prompt": "Single isolated game object: slender leather strap luxury wristwatch laid vertically. Exact overhead orthographic view, realistic miniature luxury product photography, warm soft upper-left light, fine material texture, fully inside frame, transparent background, no text, no extra objects, no external cast shadow."
+ },
+ "images/obj_earrings_v6.webp": {
+  "subtype": "object",
+  "prompt": "Single isolated game object: pair of delicate pearl drop earrings arranged side by side. Exact overhead orthographic view, realistic miniature luxury product photography, warm soft upper-left light, fine material texture, fully inside frame, transparent background, no text, no extra objects, no external cast shadow."
+ },
+ "images/obj_bracelet_v6.webp": {
+  "subtype": "object",
+  "prompt": "Single isolated game object: single gold bangle bracelet. Exact overhead orthographic view, realistic miniature luxury product photography, warm soft upper-left light, fine material texture, fully inside frame, transparent background, no text, no extra objects, no external cast shadow."
+ },
+ "images/obj_book_v6.webp": {
+  "subtype": "object",
+  "prompt": "Single isolated game object: closed premium sage green cloth bound book with fine paper edges, vertical orientation. Exact overhead orthographic view, realistic miniature luxury product photography, warm soft upper-left light, fine material texture, fully inside frame, transparent background, no text, no extra objects, no external cast shadow."
+ },
+ "images/food_detail_v6.webp": {
+  "subtype": "object",
+  "prompt": "Production sprite sheet, EXACT 4 columns by 4 rows of equally sized square cells, exactly 16 isolated items, no grid lines, no captions, no background. Each object centered within its own cell with generous transparent margins, no overlap. Realistic premium miniature product photography directly overhead, consistent warm soft light upper left, detailed materials, no text. Row-major order: 1: milk carton; 2: juice carton; 3: tray of strawberries and blueberries; 4: egg carton; 5: aluminum soda can; 6: tray of sliced fruit; 7: small square rice dish; 8: rectangular salmon fillet dish; 9: green vegetable dish; 10: small berry layer cake; 11: pink macaron; 12: strawberry tart; 13: golden croissant; 14: cream notebook; 15: sage pencil vertically; 16: gold fountain pen vertically"
+ },
+ "images/life_detail_v6.webp": {
+  "subtype": "object",
+  "prompt": "Production sprite sheet, EXACT 4 columns by 4 rows of equally sized square cells, exactly 16 isolated items, no grid lines, no captions, no background. Each object centered within its own cell with generous transparent margins, no overlap. Realistic premium miniature product photography directly overhead, consistent warm soft light upper left, detailed materials, no text. Row-major order: 1: patterned washi tape roll; 2: pink eraser; 3: folded sage shirt; 4: beige zip toiletry pouch; 5: cream sneaker; 6: pink flower bouquet vertical; 7: cream ceramic vase; 8: silk ribbon bow; 9: faceted amethyst crystal; 10: glass lavender potion bottle; 11: gold crescent moon ornament; 12: gold star ornament; 13: brass antique key; 14: miniature bed seen overhead; 15: potted plant; 16: brass table lamp"
+ },
+ "images/shape_material_v6.webp": {
+  "subtype": "background",
+  "prompt": "Square macro photograph of a single continuous smooth honey maple wood veneer surface, delicate natural grain, matte satin finish, softly lit uniform overhead, seamless-looking full bleed material texture, no edges, objects, text, shadows or pattern seams. For clipping into exact irregular puzzle piece silhouettes."
+ },
+ "images/tray_jewel_v6.webp": {
+  "subtype": "object",
+  "prompt": "Empty luxury lilac velvet lined jewelry tray, rectangular 4:3 landscape, direct orthographic overhead, brass frame, NO dividers, completely empty flat interior, isolated transparent outside, photo realistic, soft upper left lighting."
+ },
+ "images/tray_case_v6.webp": {
+  "subtype": "object",
+  "prompt": "Empty open sage leather travel case with cream lining, almost square 5:4, directly overhead orthographic, realistic brass zipper and stitched leather, no dividers, no objects, isolated transparent outside, fine product photography."
+ },
+ "images/tray_bento_v6.webp": {
+  "subtype": "object",
+  "prompt": "Empty premium Japanese rectangular bento tray with walnut rim, light maple interior, 5:3 landscape proportion, direct overhead view, no dividers, no objects, transparent outside, realistic soft daylight, high detail."
+ },
+ "images/obj_rug_v6.webp": {
+  "subtype": "object",
+  "prompt": "Single miniature rectangular woven sage and ivory rug directly overhead, fine fiber texture, isolated transparent background, no other objects"
+ },
+ "images/scene_tea_v6.webp": {
+  "subtype": "background",
+  "prompt": "Portrait 9:16 premium overhead photo of cream stone tea table and pale oak tea tray, subtle linen and morning light at margins, center and lower third completely empty, no objects or text"
+ },
+ "images/scene_craft_v6.webp": {
+  "subtype": "background",
+  "prompt": "Portrait 9:16 overhead miniature woodcraft studio table, light natural maple with soft daylight and very subtle tool shadows at extreme edge, center and lower third entirely clear, no objects or text"
+ },
+ "images/scene_mosaic_v6.webp": {
+  "subtype": "background",
+  "prompt": "Portrait 9:16 overhead luxury lavender velvet mosaic work surface, antique brass edging at far margins, subtle warm moonlight, clear empty center and bottom, no pieces or text"
+ },
+ "audio/final_snap_v6.mp3": {
+  "subtype": "effect",
+  "prompt": "Single exceptionally satisfying soft wooden and glass click as the final object fits exactly into a velvet lined tray; crisp warm tactile ASMR, subtle tiny sparkle tail, no music or voices.",
+  "duration_secs": 0.88,
+  "loop": false
+ },
+ "audio/page_turn_v6.mp3": {
+  "subtype": "effect",
+  "prompt": "Single short gentle paper page turn, silky soft quiet close-miked swish, no voices, no music, no echo.",
+  "duration_secs": 1.19,
+  "loop": false
+ }
+}

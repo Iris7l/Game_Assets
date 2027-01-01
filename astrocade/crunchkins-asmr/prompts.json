@@ -1,0 +1,14 @@
+{
+ "audio/snap.mp3": {
+  "subtype": "effect",
+  "prompt": "Extreme close-miked ASMR, one sharp brittle thin caramel sugar shell shattering under a squeeze immediately, followed by a cascade of crisp tiny crunchy candy flakes crackling. Dry clean isolated foley, no background, no voice.",
+  "duration_secs": 1.94,
+  "loop": false
+ },
+ "audio/goo.mp3": {
+  "subtype": "effect",
+  "prompt": "One soft wet jelly slime squish with a bubbly pop at the start, very close microphone ASMR rubbery squeeze and release. Clean isolated foley without music.",
+  "duration_secs": 1.76,
+  "loop": false
+ }
+}

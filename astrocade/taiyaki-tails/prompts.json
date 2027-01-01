@@ -1,0 +1,14 @@
+{
+ "images/lantern_quay.webp": {
+  "subtype": "background",
+  "prompt": "Wide horizontal 2:1 landscape background for a cozy illustrated cooking game. Evening in a little Japanese canal town as seen looking OUT from a food stall across a quiet blue canal at blue hour. Near left and far right upper corners glowing vermilion lanterns, deep indigo roof eaves, rows of warm apricot lights shining from machiya restaurants across the water, tiny curved vermilion footbridge in middle distance, reflections of gold in teal blue water, pink clouds and a pale moon, hills. Exquisite hand-painted gouache storybook with rich muted jewel colors, simplified bold shapes and dark plum outlines, light paper grain. No characters, no people, no text, no signage, no furniture or counter, no food or interface. Edge to edge art."
+ },
+ "images/sakura_lane.webp": {
+  "subtype": "background",
+  "prompt": "Wide 2:1 landscape game background, match reference gouache paint texture and deep plum outline storybook style, completely different setting. A Japanese hillside festival at sunset, radiant peach sky, towering pink cherry blossom branches framing a five story vermilion pagoda and stalls under pink paper lanterns, petals and stone steps, distant mountains in mauve. Vivid glowing color. Unobstructed vista seen looking out from the food stall. No food, no UI, no text, no people, no foreground countertop. Full bleed."
+ },
+ "images/star_pier.webp": {
+  "subtype": "background",
+  "prompt": "Wide 2:1 landscape game background, match reference gouache paint texture and deep plum outline storybook style, completely different setting. A seaside Japanese fishing pier at deep indigo night. Large colorful golden and rose fireworks against stars, magical turquoise waves, striped lighthouse to the right, warm glowing windows on little fishing boats and strings of festival lights on edges. Vivid glowing color. Unobstructed vista seen looking out from the food stall. No food, no UI, no text, no people, no foreground countertop. Full bleed."
+ }
+}

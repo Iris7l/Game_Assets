@@ -1,0 +1,210 @@
+{
+ "images/canyon.webp": {
+  "subtype": "background",
+  "prompt": "Portrait 9:16 polished casual mobile game environment, 2.5D illustrated gold rush mining cross-section. Top 25% warm western desert canyon sunset with a flat sandy ledge, bottom 75% underground earth cutaway with richly detailed layered warm brown rock, small subtle embedded pebbles, timber supports only at far edges, darker at bottom. Entire central underground area clear unobstructed for separate interactive mineral sprites. Warm bounce lighting, cinematic hand-painted 3D-rendered look, professional game art, no text, no characters, no gold nuggets, no UI."
+ },
+ "images/miner.webp": {
+  "subtype": "character",
+  "prompt": "One isolated charming stylized 3D cartoon gold rush prospector seated operating a small brass and iron rope winch mining machine, facing front slightly right, big expressive eyes, orange neckerchief, tan hat, denim overalls, work boots, rounded premium mobile game art, beautifully rendered wood and metal textures, compact silhouette, full object visible, transparent background, no text, no rope dangling below machine."
+ },
+ "images/nugget.webp": {
+  "subtype": "object",
+  "prompt": "Single isolated chunky naturally irregular metallic gold nugget, rich realistic polished golden facets with rounded rugged rock shapes, subtle scratches, warm cinematic highlights, premium stylized 3D casual mobile game sprite, front three-quarter view, centered full object, transparent background, no text, no shadow outside object."
+ },
+ "images/diamond.webp": {
+  "subtype": "object",
+  "prompt": "Single isolated large exquisite cut cyan diamond gemstone, classic brilliant cut silhouette, crisp translucent facets, deep blue refraction and icy highlights, premium stylized 3D casual mobile game sprite, centered full object on transparent background, no text."
+ },
+ "images/gus.webp": {
+  "subtype": "character",
+  "prompt": "Original memorable comedic elderly western gold prospector character for premium casual game, huge expressive white moustache and eyebrows, bulbous rosy nose, gap tooth grin, tiny round spectacles on forehead, patched oversized brown hat, teal shirt and suspenders, seated leaning forward on compact brass rope winch with both hands gripping crank, full isolated silhouette, exaggerated appealing animated feature film style 3D rendered illustration, detailed material shading, transparent background, no words, front three-quarter, machine under hands, no dangling rope."
+ },
+ "images/hank.webp": {
+  "subtype": "character",
+  "prompt": "Original hilarious big muscular gold miner, enormous forearms and tiny head, black handlebar moustache, red bandana and striped cream vest, seated on compact brass and steel mining rope winch holding crank, full isolated silhouette, expressive cocky grin, premium 3D cartoon casual mobile game rendering, transparent background, front three-quarter, no words, no dangling rope."
+ },
+ "images/rose.webp": {
+  "subtype": "character",
+  "prompt": "Original charming redhead female treasure prospector, freckled face, oversized goggles above eyebrows, asymmetric red braid, violet jacket and leather gloves, mischievous confident smile, seated operating compact brass and steel mining rope winch with hands on crank, full isolated silhouette, premium feature animation style 3D cartoon casual game sprite, transparent background, front three-quarter, no words, no dangling rope."
+ },
+ "images/gus_strain.webp": {
+  "subtype": "character",
+  "prompt": "Same exact character and winch as reference, matching full silhouette scale and camera, but exaggerated comical straining expression, eyes squeezed shut, cheeks red, teeth clenched, white moustache bristling, torso leaning backwards with both hands pulling crank, sweat drops near temple. Full isolated sprite, transparent background."
+ },
+ "images/gus_joy.webp": {
+  "subtype": "character",
+  "prompt": "Same exact character and winch as reference, matching full silhouette scale and camera, but delighted open-mouthed toothy laugh, one fist raised, joyful eyes, exuberant celebration, white moustache. Full isolated sprite, transparent background."
+ },
+ "images/gus_sulk.webp": {
+  "subtype": "character",
+  "prompt": "Same exact character and winch as reference, matching full silhouette scale and camera, but comically disappointed with drooping moustache, eyes half closed, one hand on forehead, slumped posture. Full isolated sprite, transparent background."
+ },
+ "images/hank_strain.webp": {
+  "subtype": "character",
+  "prompt": "Same exact character and winch as reference, same framing, muscular arms flexing and teeth gritted, pulling crank, cartoon sweat, determined expression. Full isolated sprite, transparent background."
+ },
+ "images/rose_joy.webp": {
+  "subtype": "character",
+  "prompt": "Same exact character and winch as reference, same framing, delighted bright eyes, wide grin, one fist raised triumphantly. Full isolated sprite, transparent background."
+ },
+ "images/rock.webp": {
+  "subtype": "object",
+  "prompt": "Single isolated irregular rough slate-gray boulder, layered mineral strata, natural cracks, stylized premium 3D game art, no gold or gems, transparent background."
+ },
+ "images/chest.webp": {
+  "subtype": "object",
+  "prompt": "Single isolated old western treasure chest, deep walnut planks, aged brass corner bands and lock, subtle weathering, warm premium 3D casual game art, front three-quarter view, transparent background."
+ },
+ "images/gus_blink.webp": {
+  "subtype": "character",
+  "prompt": "Same exact character, seated winch, pose, silhouette and camera as reference, only eyes gently closed in a natural blink, transparent isolated full sprite."
+ },
+ "images/hank_joy.webp": {
+  "subtype": "character",
+  "prompt": "Same character and winch, full isolated transparent sprite, exaggerated joyous broad grin and one raised fist, matching reference camera and scale."
+ },
+ "images/hank_sulk.webp": {
+  "subtype": "character",
+  "prompt": "Same character and winch, full isolated transparent sprite, comically dejected slouch and disappointed expression, matching reference camera and scale."
+ },
+ "images/rose_strain.webp": {
+  "subtype": "character",
+  "prompt": "Same character and winch, full isolated transparent sprite, cheeks flushed, teeth gritted, leaning back pulling crank with effort, matching reference camera and scale."
+ },
+ "images/rose_sulk.webp": {
+  "subtype": "character",
+  "prompt": "Same character and winch, full isolated transparent sprite, disappointed frown and facepalm, matching reference camera and scale."
+ },
+ "images/tonic.webp": {
+  "subtype": "object",
+  "prompt": "Single isolated premium stylized 3D cartoon game item: squat antique glass bottle of amber glowing strength tonic, cork, brass collar, tiny lightning emblem, no text, transparent background, full silhouette."
+ },
+ "images/polish.webp": {
+  "subtype": "object",
+  "prompt": "Single isolated premium stylized 3D cartoon game item: small blue glass bottle of gemstone polish with a faceted cyan gemstone attached to its brass cap, no lettering, transparent background."
+ },
+ "images/tnt.webp": {
+  "subtype": "object",
+  "prompt": "Single isolated premium stylized 3D cartoon game item: bundle of red mining dynamite sticks tied with twine, cartoon unlit short fuse, no lettering, transparent background."
+ },
+ "images/guide.webp": {
+  "subtype": "object",
+  "prompt": "Single isolated premium stylized 3D cartoon game item: worn brown leather miner field guide with embossed silver rock symbol, golden corners, no words, transparent background."
+ },
+ "images/charm.webp": {
+  "subtype": "object",
+  "prompt": "Single isolated premium stylized 3D cartoon game item: brilliant green four-leaf clover charm mounted in brass horseshoe, transparent background, no text."
+ },
+ "images/mole.webp": {
+  "subtype": "character",
+  "prompt": "Single isolated adorable comical round brown mole, huge pink nose, tiny eyes, broad digging paws, little yellow hard hat, side-facing right, full silhouette, high quality stylized 3D casual mobile game sprite, transparent background."
+ },
+ "images/crystal_mine.webp": {
+  "subtype": "background",
+  "prompt": "Portrait 9:16 premium stylized 2.5D cutaway mining game background. Top 25% twilight rocky mountain ledge, bottom 75% deep dark purple slate and teal crystal cavern. Subtle luminous small crystals only on far edges, central region clear and muted for separate interactive items. No foreground objects, no text, no characters, hand-painted 3D rendered look."
+ },
+ "images/hazard.webp": {
+  "subtype": "object",
+  "prompt": "Single isolated rounded heavy ancient dark gray stone mining obstacle with jagged cracks, iron banding and yellow black painted warning stripes, premium stylized 3D cartoon game sprite, full silhouette transparent background, no text."
+ },
+ "images/pig.webp": {
+  "subtype": "character",
+  "prompt": "Adorable plump pink pig with curly tail, tiny legs, comic expression, side view facing right, polished 3D casual game sprite, isolated transparent background."
+ },
+ "images/skull.webp": {
+  "subtype": "object",
+  "prompt": "Single cartoon ivory human skull, friendly non-scary stylized antique archaeological prop, large eye sockets, worn bone texture, isolated transparent background."
+ },
+ "images/bone.webp": {
+  "subtype": "object",
+  "prompt": "Single stylized ivory fossil long bone with rounded ends, warm weathered texture, premium cartoon game object, transparent background."
+ },
+ "images/bag.webp": {
+  "subtype": "object",
+  "prompt": "Single tied burlap mystery sack, stitched patch with question mark, rounded full sack, premium stylized 3D casual game art, transparent background."
+ },
+ "images/barrel.webp": {
+  "subtype": "object",
+  "prompt": "Single fictional cartoon mining explosive barrel, red wooden barrel with black bands and yellow warning symbol, stylized game prop, transparent background."
+ },
+ "images/boneguide.webp": {
+  "subtype": "object",
+  "prompt": "Single antique leather archaeology handbook with embossed bone symbol, golden corners, no text, transparent background."
+ },
+ "images/magnet.webp": {
+  "subtype": "object",
+  "prompt": "Single polished stylized 3D game sprite of a chunky red and brass horseshoe mining magnet with blue magnetic glow, isolated transparent background, no text."
+ },
+ "images/ice.webp": {
+  "subtype": "object",
+  "prompt": "Single large translucent icy blue crystal block with a golden nugget visibly frozen inside, stylized 3D mobile game art, transparent isolated sprite."
+ },
+ "images/cart.webp": {
+  "subtype": "object",
+  "prompt": "Single side view antique mine trolley filled with shiny gold ore, aged wooden sides and iron wheels, premium 3D cartoon game sprite on transparent background."
+ },
+ "images/bat.webp": {
+  "subtype": "character",
+  "prompt": "Single expressive comical little purple cave bat, big eyes, wings spread, stylized premium 3D cartoon game sprite, isolated transparent background."
+ },
+ "images/portal.webp": {
+  "subtype": "object",
+  "prompt": "Single circular ancient bronze mining portal ring with luminous teal swirling magical energy inside, front view, isolated transparent background, premium stylized 3D game art."
+ },
+ "images/ice_mine.webp": {
+  "subtype": "background",
+  "prompt": "Portrait 9:16 cutaway mine environment, top 25 percent snowy mountain ledge and sky, lower 75 percent blue-grey layered frozen underground rock, sparse icy crystals along sides only, clear central region for separate sprites, premium 2.5D hand-painted 3D cartoon game art, no characters or text."
+ },
+ "images/clockgear.webp": {
+  "subtype": "object",
+  "prompt": "Single antique brass pocket watch with a teal crystal dial and gear trim, polished stylized 3D cartoon game item, transparent background, no text."
+ },
+ "images/ruby.webp": {
+  "subtype": "object",
+  "prompt": "Single brilliant cut deep red ruby, faceted jewel, professional 3D cartoon game sprite, glossy highlights, transparent background."
+ },
+ "images/lantern.webp": {
+  "subtype": "object",
+  "prompt": "Single antique brass miner lantern with glowing amber glass and handle, polished stylized 3D casual game sprite, isolated transparent background."
+ },
+ "images/shopkeeper.webp": {
+  "subtype": "character",
+  "prompt": "Original charming comedic old western frontier mining supply shopkeeper, portly friendly man with bushy brown moustache, green visor, round glasses, rolled up cream sleeves and brown apron, leaning forward behind a rustic wooden counter, waist-up with counter fully visible, expressive face, warm high quality stylized 3D animated feature game art, isolated transparent background, no text, no products on counter."
+ },
+ "images/bonejack.webp": {
+  "subtype": "character",
+  "prompt": "Original lovable skeleton cowboy prospector, BONE JACK, dusty ochre battered mining hat, huge expressive dark eye sockets with warm tiny pupil lights, comical toothy grin, red bandana, denim and tan leather mining overalls, short broad cartoon body and gloved hands. Upright front-facing idle with both hands on a small mining winch handle, facing camera, full character silhouette with feet, no text. Same high-end stylized 3D rendered toy proportions, lighting, material finish and framing as the three existing miners. Friendly funny not scary, highly distinctive silhouette. Transparent background."
+ },
+ "images/robodig.webp": {
+  "subtype": "character",
+  "prompt": "Original lovable vintage mining robot ROBO DIG, squat rounded yellow brass industrial robot body, expressive two big turquoise glowing eyes on dark glass face, quirky asymmetrical antenna and small dented hardhat, big articulated metal arms and boots, teal accent details, small mining winch handle held in both hands. Upright front-facing idle full-body character sprite, feet visible, no text. High-end stylized 3D rendered toy proportions and lighting matching existing cartoon miners, intricate believable weathered metal, charismatic funny friendly face. Transparent background."
+ },
+ "images/maxwell.webp": {
+  "subtype": "character",
+  "prompt": "Original eccentric cartoon inventor prospector MAD MAXWELL, short plump man with outrageous curled grey moustache, wild grey eyebrows, round copper goggles pushed up onto leather cap, mischievous expressive eyes and crooked smile, rich purple work vest with leather pockets, striped orange scarf, copper tools, gloved hands on mining winch handle. Full-body upright front-facing idle character sprite, feet visible, no text. Same polished stylized 3D rendered toy proportions and framing as the existing game miners, wonderfully distinctive silhouette, friendly comedic personality. Transparent background."
+ },
+ "audio/bg_menu.mp3": {
+  "subtype": "music",
+  "prompt": "Original lighthearted Western gold rush title theme, 100 bpm, acoustic plucked banjo and guitar, warm upright bass, gentle brushed percussion, memorable playful two-bar motif, polished cozy cartoon arcade game, no vocals, no recognizable existing melody, seamless loop with no fade.",
+  "duration_secs": 19.17968253968254,
+  "loop": true
+ },
+ "audio/bg_party.mp3": {
+  "subtype": "music",
+  "prompt": "Original energetic comic Western gold rush arcade contest music, 120 bpm, tight plucked banjo and acoustic guitar, light snare brushes and upright bass, syncopated playful phrases, lively but not abrasive, no loud cymbals, no vocals, no existing melody, seamless loop.",
+  "duration_secs": 19.992375,
+  "loop": true
+ },
+ "audio/bg_solo.mp3": {
+  "subtype": "music",
+  "prompt": "Original relaxed adventurous Western mine exploration game music, 92 bpm, soft acoustic guitar and mandolin, gently bouncing bass and subtle percussion, a little mysterious yet cheerful, restrained dynamics, no vocals, no existing melody, seamless loop.",
+  "duration_secs": 20.874739229024943,
+  "loop": true
+ },
+ "audio/bg_shop.mp3": {
+  "subtype": "music",
+  "prompt": "Original cozy whimsical old Western miner supply shop instrumental, 80 bpm, warm fingerpicked acoustic guitar, subtle saloon piano and soft upright bass, cheerful unhurried, restrained dynamics, no vocals, no existing melody, seamless loop.",
+  "duration_secs": 20.990833333333335,
+  "loop": true
+ }
+}

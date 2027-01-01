@@ -1,0 +1,8 @@
+{
+ "audio/moo.mp3": {
+  "subtype": "effect",
+  "prompt": "A single funny surprised cow moo rising upward in pitch as it floats away. Very short, immediately starts, clean isolated cute cartoon animal sound, no music.",
+  "duration_secs": 1.97,
+  "loop": false
+ }
+}

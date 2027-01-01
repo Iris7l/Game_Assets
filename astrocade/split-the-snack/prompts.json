@@ -1,0 +1,8 @@
+{
+ "audio/swipe.mp3": {
+  "subtype": "effect",
+  "prompt": "Instant sharp swift swoosh slicing through a crispy pizza, followed by a short dry crunch, close detailed satisfying ASMR foley. No voices or music.",
+  "duration_secs": 1.75,
+  "loop": false
+ }
+}

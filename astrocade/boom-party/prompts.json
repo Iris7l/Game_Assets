@@ -1,0 +1,40 @@
+{
+ "images/workshop_hero_collection.webp": {
+  "subtype": "character",
+  "prompt": "Premium original 3D-rendered collectible toy robot character sprite atlas for a cute mobile Bomberman-inspired game BOOM PARTY. EXACT 3 columns by 2 rows equally sized square cells, 3:2 image, no borders, no text, no labels, pure uniform chroma green #00ff00 background, no floor, no cast shadow beyond each object. Each toy centered completely in its own cell, clear 12% margin on all sides, full body, identical camera front three-quarter view, each distinct silhouette. Top left BOP: warm honey-yellow round retro television bot, teal expressive eyes, short antenna with glowing bulb, cream casing, little feet. Top middle DASH: sleek cyan rabbit-eared racer bot, glossy white cyan racing suit, dark visor, confident grin, aerodynamic sneaker legs. Top right TANK: chunky orange copper construction robot, oversized armored shoulders, rugged treads for feet, cream plates, determined eyes. Bottom left SPARK: lavender magical cosmic robot with gold star crown antenna, dark purple cape-like rear plating, violet crystal core, playful eyes. Bottom middle MINT: mint green botanical robot, two leafy sprouts, rounded cream ceramic shell, leaf-shaped shoulder panels, adorable sleepy eyes. Bottom right leave entirely solid green empty. Cinema 4D/Blender product render, physically based glossy vinyl, fine panel gaps, subtle metallic trim, soft studio lighting, beautiful bevels and sculpted volumes. NO flat shapes, no writing, no extra characters."
+ },
+ "images/workshop_bomb_collection.webp": {
+  "subtype": "object",
+  "prompt": "Original premium 3D mobile game collectible bomb skin sprite atlas, EXACT 3 columns by 2 rows equally sized square cells, 3:2 image, pure uniform chroma green #00ff00 background without floor or cast shadows, no text, no dividers. Each object fully inside and centered in its cell with 12% clear margins. Top left classic: charcoal navy spherical cartoon bomb with polished metallic rim, brass fuse and tiny gold spark; top middle Ice Pop: multifaceted translucent cyan crystal bomb, frost snowflake, silver cap and crystalline fuse; top right Magma: black obsidian bomb with luminous orange lava fissures, molten gold cap; bottom left Galaxy: dark violet translucent orb full of swirling nebula and stars, floating golden orbital ring and star fuse; bottom middle Gold Star: opulent gold star-shaped bomb, gold metal bevels, amber gem core and cream fuse; bottom right leave solid green empty. Realistic Blender/C4D product render, toy-like, highly distinct silhouettes, vivid materials, sharp details, orthographic three-quarter view, no letters, no people."
+ },
+ "audio/bgm_menu.mp3": {
+  "subtype": "music",
+  "prompt": "Original instrumental seamless loop for BOOM PARTY, a colorful toy robot bomb arena game. 105 BPM charming playful toy robot workshop, bouncy pizzicato, soft marimba and rounded retro synth, gentle drums. No vocals, no sound effects, no recognizable existing melody. Consistent moderate loudness, no jarring intro or outro, leave space for gameplay effects.",
+  "duration_secs": 41.14577083333333,
+  "loop": true
+ },
+ "audio/bgm_garden.mp3": {
+  "subtype": "music",
+  "prompt": "Original instrumental seamless loop for BOOM PARTY, a colorful toy robot bomb arena game. 120 BPM happy bright garden arcade adventure, bouncy marimba, plucked strings, light percussion, catchy melodic variations. No vocals, no sound effects, no recognizable existing melody. Consistent moderate loudness, no jarring intro or outro, leave space for gameplay effects.",
+  "duration_secs": 43.97860416666666,
+  "loop": true
+ },
+ "audio/bgm_frost.mp3": {
+  "subtype": "music",
+  "prompt": "Original instrumental seamless loop for BOOM PARTY, a colorful toy robot bomb arena game. 115 BPM cheerful snowy arcade, crystalline bells and soft celesta, bouncing bass and crisp light drums, sparkling but not sleepy. No vocals, no sound effects, no recognizable existing melody. Consistent moderate loudness, no jarring intro or outro, leave space for gameplay effects.",
+  "duration_secs": 43.81604166666666,
+  "loop": true
+ },
+ "audio/bgm_candy.mp3": {
+  "subtype": "music",
+  "prompt": "Original instrumental seamless loop for BOOM PARTY, a colorful toy robot bomb arena game. 130 BPM playful sugar-pop arcade electronic instrumental, syncopated plucks, bubbly synth melody, warm bass, light percussion. No vocals, no sound effects, no recognizable existing melody. Consistent moderate loudness, no jarring intro or outro, leave space for gameplay effects.",
+  "duration_secs": 42.446083333333334,
+  "loop": true
+ },
+ "audio/bgm_final.mp3": {
+  "subtype": "music",
+  "prompt": "Original instrumental seamless loop for BOOM PARTY, a colorful toy robot bomb arena game. 145 BPM exciting cute arcade championship, upbeat chiptune melody, energetic bouncy bass, light drums, celebratory not aggressive. No vocals, no sound effects, no recognizable existing melody. Consistent moderate loudness, no jarring intro or outro, leave space for gameplay effects.",
+  "duration_secs": 46.323791666666665,
+  "loop": true
+ }
+}

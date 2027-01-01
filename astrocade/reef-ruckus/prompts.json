@@ -1,0 +1,12 @@
+{
+ "audio/chomp.mp3": {
+  "subtype": "effect",
+  "prompt": "Single playful underwater chomp and tiny glug of bubbles right on the attack, close cartoon foley, clear and punchy. No voices or music.",
+  "duration_secs": 1.47,
+  "loop": false
+ },
+ "images/lagoon.webp": {
+  "subtype": "background",
+  "prompt": "Tall 9:16 portrait underwater game background. Gorgeous lush animated feature film quality illustration of a tropical reef looking up towards a bright turquoise surface with soft sunbeams cutting through luminous deep azure water. The middle 75 percent of the frame is clear rich blue open water, soft gradients. Framing the bottom corners only are intricate painterly pink branch coral, waving emerald kelp, tiny golden starfish on purple rocks and glimmers of treasure. A sense of magical depth, saturated and atmospheric. No fish or animals in the water, no characters, no text, no interface."
+ }
+}

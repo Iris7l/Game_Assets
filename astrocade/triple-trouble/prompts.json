@@ -1,0 +1,154 @@
+{
+ "images/tt_bunny.webp": {
+  "subtype": "character",
+  "prompt": "Single centered collectible premium 3D designer toy character: ivory cream baby rabbit, long upright ears, peach inner ears, tiny paws. Full body seated, front three quarter camera, oversized head, charming friendly eyes, tactile high detail soft flocked vinyl material, warm softbox studio illumination, subtle ambient occlusion, gentle pastel palette, isolated transparent background, no props, no letters, no frame, no floor plane. Entire silhouette within canvas with 12% clear margin. Consistent art direction for a luxury mobile tile matching game, readable at tiny icon sizes."
+ },
+ "images/tt_panda.webp": {
+  "subtype": "character",
+  "prompt": "Single centered collectible premium 3D designer toy character: round fluffy red panda cub, orange russet fur and cream mask, dark paws. Full body seated, front three quarter camera, oversized head, charming friendly eyes, tactile high detail soft flocked vinyl material, warm softbox studio illumination, subtle ambient occlusion, gentle pastel palette, isolated transparent background, no props, no letters, no frame, no floor plane. Entire silhouette within canvas with 12% clear margin. Consistent art direction for a luxury mobile tile matching game, readable at tiny icon sizes."
+ },
+ "images/tt_capybara.webp": {
+  "subtype": "character",
+  "prompt": "Single centered collectible premium 3D designer toy character: adorable cinnamon capybara baby, broad rounded snout, small ears. Full body seated, front three quarter camera, oversized head, charming friendly eyes, tactile high detail soft flocked vinyl material, warm softbox studio illumination, subtle ambient occlusion, gentle pastel palette, isolated transparent background, no props, no letters, no frame, no floor plane. Entire silhouette within canvas with 12% clear margin. Consistent art direction for a luxury mobile tile matching game, readable at tiny icon sizes."
+ },
+ "images/tt_frog.webp": {
+  "subtype": "character",
+  "prompt": "Single centered collectible premium 3D designer toy character: chubby mint green tree frog, bulging round eyes and cream belly. Full body seated, front three quarter camera, oversized head, charming friendly eyes, tactile high detail soft flocked vinyl material, warm softbox studio illumination, subtle ambient occlusion, gentle pastel palette, isolated transparent background, no props, no letters, no frame, no floor plane. Entire silhouette within canvas with 12% clear margin. Consistent art direction for a luxury mobile tile matching game, readable at tiny icon sizes."
+ },
+ "images/tt_penguin.webp": {
+  "subtype": "character",
+  "prompt": "Single centered collectible premium 3D designer toy character: fluffy charcoal and ivory baby emperor penguin, tiny amber beak. Full body seated, front three quarter camera, oversized head, charming friendly eyes, tactile high detail soft flocked vinyl material, warm softbox studio illumination, subtle ambient occlusion, gentle pastel palette, isolated transparent background, no props, no letters, no frame, no floor plane. Entire silhouette within canvas with 12% clear margin. Consistent art direction for a luxury mobile tile matching game, readable at tiny icon sizes."
+ },
+ "images/tt_axolotl.webp": {
+  "subtype": "character",
+  "prompt": "Single centered collectible premium 3D designer toy character: round pastel pink axolotl, six coral external gills, little feet. Full body seated, front three quarter camera, oversized head, charming friendly eyes, tactile high detail soft flocked vinyl material, warm softbox studio illumination, subtle ambient occlusion, gentle pastel palette, isolated transparent background, no props, no letters, no frame, no floor plane. Entire silhouette within canvas with 12% clear margin. Consistent art direction for a luxury mobile tile matching game, readable at tiny icon sizes."
+ },
+ "images/tt_fox.webp": {
+  "subtype": "character",
+  "prompt": "One premium 3D collectible designer toy, baby orange fox with ivory muzzle, tall pointed ears and fluffy curled tail. Seated front three-quarter view, oversized head, tactile high-detail flocked vinyl or soft fur, soft warm studio light, pastel palette, strong readable silhouette at tiny size, entire body centered with 12% clear margin, transparent background, no props, text, frame or floor."
+ },
+ "images/tt_koala.webp": {
+  "subtype": "character",
+  "prompt": "One premium 3D collectible designer toy, soft silver grey baby koala, round ears, dark oval nose. Seated front three-quarter view, oversized head, tactile high-detail flocked vinyl or soft fur, soft warm studio light, pastel palette, strong readable silhouette at tiny size, entire body centered with 12% clear margin, transparent background, no props, text, frame or floor."
+ },
+ "images/tt_bear.webp": {
+  "subtype": "character",
+  "prompt": "One premium 3D collectible designer toy, round caramel teddy bear cub with small rounded ears and ivory muzzle. Seated front three-quarter view, oversized head, tactile high-detail flocked vinyl or soft fur, soft warm studio light, pastel palette, strong readable silhouette at tiny size, entire body centered with 12% clear margin, transparent background, no props, text, frame or floor."
+ },
+ "images/tt_cat.webp": {
+  "subtype": "character",
+  "prompt": "One premium 3D collectible designer toy, lavender cream kitten with triangular ears and curled tail. Seated front three-quarter view, oversized head, tactile high-detail flocked vinyl or soft fur, soft warm studio light, pastel palette, strong readable silhouette at tiny size, entire body centered with 12% clear margin, transparent background, no props, text, frame or floor."
+ },
+ "images/tt_seal.webp": {
+  "subtype": "character",
+  "prompt": "One premium 3D collectible designer toy, snow white baby seal with round body, black nose and tiny flippers. Seated front three-quarter view, oversized head, tactile high-detail flocked vinyl or soft fur, soft warm studio light, pastel palette, strong readable silhouette at tiny size, entire body centered with 12% clear margin, transparent background, no props, text, frame or floor."
+ },
+ "images/tt_chick.webp": {
+  "subtype": "character",
+  "prompt": "Single buttery yellow baby chick collectible 3D designer toy, fluffy soft fur, tiny amber beak, oversized head, studio lighting, pastel tones, front three-quarter full body centered, transparent background, no floor, no text."
+ },
+ "images/tt_garden.webp": {
+  "subtype": "background",
+  "prompt": "Portrait 9:16 premium cozy miniature woodland toy garden diorama background, mossy sage green, tiny pastel cream flowers and mushrooms at edges, soft morning sunlight, center mostly clear and low contrast for puzzle tiles, subtle depth of field, sophisticated tactile miniature photography, no characters, no text, no UI."
+ },
+ "audio/tt_match.mp3": {
+  "subtype": "effect",
+  "prompt": "Short satisfying three delicate ceramic porcelain clicks followed by a warm sparkling bell flourish, tactile ASMR, soft, clean, no voice, no music, no harsh transients, finish within one second then silence.",
+  "duration_secs": 1.37,
+  "loop": false
+ },
+ "audio/tt_music.mp3": {
+  "subtype": "music",
+  "prompt": "Original cozy miniature woodland puzzle game instrumental background loop, light felt piano, muted marimba, soft pizzicato, calming playful melody, gentle 80 BPM, no vocals, unobtrusive.",
+  "duration_secs": 30.000166666666665,
+  "loop": true
+ },
+ "images/tt_v3_woodland.webp": {
+  "subtype": "background",
+  "prompt": "A premium miniature woodland habitat diorama, vertical 9:16, moss velvet hills, small cream flowers, tiny wooden cottage, rounded sculpted trees and soft morning sunlight, detailed tactile miniature macro photography, clear central space, no animals, text or UI."
+ },
+ "images/tt_v3_ocean.webp": {
+  "subtype": "background",
+  "prompt": "A premium miniature seaside habitat diorama, vertical 9:16, soft turquoise shallow water, pearlescent shells and rounded sand dunes, tiny pastel lighthouse at edge, subtle light caustics, clear center, tactile miniature studio photography, no animals text or UI."
+ },
+ "images/tt_v3_snow.webp": {
+  "subtype": "background",
+  "prompt": "A premium miniature winter habitat diorama vertical 9:16, soft fluffy snow, warm glowing tiny wooden cabin at edge, icy blue and cream, sculpted fir trees, clear central space, warm soft studio light, no animals text or UI."
+ },
+ "images/tt_v3_bunny.webp": {
+  "subtype": "character",
+  "prompt": "Refine this character into one premium collectible miniature mascot: ivory rabbit with peach ears. Preserve species and silhouette; rounded sculpted proportions, subtle dense microfibre flocking, glassy bead eyes with catchlights, warm peach blush, very soft studio illumination, consistent front-facing three-quarter full-body pose, centered with 8% margin, transparent background, no floor, no text, no accessories. Luxury designer toy product photography, legible at 96px."
+ },
+ "images/tt_v3_panda.webp": {
+  "subtype": "character",
+  "prompt": "Refine this character into one premium collectible miniature mascot: red panda cub with cream mask. Preserve species and silhouette; rounded sculpted proportions, subtle dense microfibre flocking, glassy bead eyes with catchlights, warm peach blush, very soft studio illumination, consistent front-facing three-quarter full-body pose, centered with 8% margin, transparent background, no floor, no text, no accessories. Luxury designer toy product photography, legible at 96px."
+ },
+ "images/tt_v3_capybara.webp": {
+  "subtype": "character",
+  "prompt": "Refine this character into one premium collectible miniature mascot: cinnamon capybara with broad snout. Preserve species and silhouette; rounded sculpted proportions, subtle dense microfibre flocking, glassy bead eyes with catchlights, warm peach blush, very soft studio illumination, consistent front-facing three-quarter full-body pose, centered with 8% margin, transparent background, no floor, no text, no accessories. Luxury designer toy product photography, legible at 96px."
+ },
+ "images/tt_v3_frog.webp": {
+  "subtype": "character",
+  "prompt": "Refine this character into one premium collectible miniature mascot: mint green frog with cream belly. Preserve species and silhouette; rounded sculpted proportions, subtle dense microfibre flocking, glassy bead eyes with catchlights, warm peach blush, very soft studio illumination, consistent front-facing three-quarter full-body pose, centered with 8% margin, transparent background, no floor, no text, no accessories. Luxury designer toy product photography, legible at 96px."
+ },
+ "audio/tt_v3_click.mp3": {
+  "subtype": "effect",
+  "prompt": "One tiny tactile ceramic tile pickup, soft porcelain tap and gentle wooden clack, clean close microphone ASMR, no voices or music, one short transient then silence.",
+  "duration_secs": 1.69,
+  "loop": false
+ },
+ "audio/tt_v3_combo.mp3": {
+  "subtype": "effect",
+  "prompt": "A satisfying escalating cascade of three porcelain clinks, soft glass sparkle and gentle warm chime, cozy mobile puzzle ASMR, crisp but not loud, finish in under 1 second.",
+  "duration_secs": 2,
+  "loop": false
+ },
+ "images/tt_v3_penguin.webp": {
+  "subtype": "character",
+  "prompt": "Refine this character into a premium collectible miniature mascot: charcoal ivory baby emperor penguin. Preserve species and silhouette; rounded sculpted proportions, dense soft microfibre flocking, glassy bead eyes with catchlights, warm subtle blush, soft warm studio light, consistent front three-quarter full-body pose, centered with 8% margin, transparent background, no floor, text or accessories. Luxury designer toy product photography, legible at 96px."
+ },
+ "images/tt_v3_axolotl.webp": {
+  "subtype": "character",
+  "prompt": "Refine this character into a premium collectible miniature mascot: pink axolotl with coral external gills. Preserve species and silhouette; rounded sculpted proportions, dense soft microfibre flocking, glassy bead eyes with catchlights, warm subtle blush, soft warm studio light, consistent front three-quarter full-body pose, centered with 8% margin, transparent background, no floor, text or accessories. Luxury designer toy product photography, legible at 96px."
+ },
+ "images/tt_v3_fox.webp": {
+  "subtype": "character",
+  "prompt": "Refine this character into a premium collectible miniature mascot: russet fox cub with cream muzzle. Preserve species and silhouette; rounded sculpted proportions, dense soft microfibre flocking, glassy bead eyes with catchlights, warm subtle blush, soft warm studio light, consistent front three-quarter full-body pose, centered with 8% margin, transparent background, no floor, text or accessories. Luxury designer toy product photography, legible at 96px."
+ },
+ "images/tt_v3_koala.webp": {
+  "subtype": "character",
+  "prompt": "Refine this character into a premium collectible miniature mascot: silver grey koala with round ears. Preserve species and silhouette; rounded sculpted proportions, dense soft microfibre flocking, glassy bead eyes with catchlights, warm subtle blush, soft warm studio light, consistent front three-quarter full-body pose, centered with 8% margin, transparent background, no floor, text or accessories. Luxury designer toy product photography, legible at 96px."
+ },
+ "images/tt_v3_bear.webp": {
+  "subtype": "character",
+  "prompt": "Refine this character into a premium collectible miniature mascot: caramel teddy bear cub. Preserve species and silhouette; rounded sculpted proportions, dense soft microfibre flocking, glassy bead eyes with catchlights, warm subtle blush, soft warm studio light, consistent front three-quarter full-body pose, centered with 8% margin, transparent background, no floor, text or accessories. Luxury designer toy product photography, legible at 96px."
+ },
+ "images/tt_v3_cat.webp": {
+  "subtype": "character",
+  "prompt": "Refine this character into a premium collectible miniature mascot: lavender cream kitten. Preserve species and silhouette; rounded sculpted proportions, dense soft microfibre flocking, glassy bead eyes with catchlights, warm subtle blush, soft warm studio light, consistent front three-quarter full-body pose, centered with 8% margin, transparent background, no floor, text or accessories. Luxury designer toy product photography, legible at 96px."
+ },
+ "images/tt_v3_seal.webp": {
+  "subtype": "character",
+  "prompt": "Refine this character into a premium collectible miniature mascot: snow white round baby seal. Preserve species and silhouette; rounded sculpted proportions, dense soft microfibre flocking, glassy bead eyes with catchlights, warm subtle blush, soft warm studio light, consistent front three-quarter full-body pose, centered with 8% margin, transparent background, no floor, text or accessories. Luxury designer toy product photography, legible at 96px."
+ },
+ "images/tt_v3_chick.webp": {
+  "subtype": "character",
+  "prompt": "Refine this character into a premium collectible miniature mascot: butter yellow fluffy chick. Preserve species and silhouette; rounded sculpted proportions, dense soft microfibre flocking, glassy bead eyes with catchlights, warm subtle blush, soft warm studio light, consistent front three-quarter full-body pose, centered with 8% margin, transparent background, no floor, text or accessories. Luxury designer toy product photography, legible at 96px."
+ },
+ "images/tt_v3_sweets.webp": {
+  "subtype": "background",
+  "prompt": "Portrait 9:16 premium miniature dessert garden habitat diorama, strawberry cream cottages, pastel macarons, wafer fences, sculpted cream hills at edges, clear central space, tactile detailed miniature studio photography, no animals text or UI."
+ },
+ "images/tt_v5_flowers.webp": {
+  "subtype": "object",
+  "prompt": "One isolated luxury miniature toy diorama accessory: tiny circular moss flower bed, cream and blush miniature flowers, ceramic low planter. Soft warm studio light, tactile sculpted miniature photography, front three-quarter view, transparent background, no text, no ground plane, entire object centered."
+ },
+ "images/tt_v5_lantern.webp": {
+  "subtype": "object",
+  "prompt": "One isolated luxury miniature toy diorama accessory: miniature warm golden garden lantern, walnut wooden frame and frosted glass. Soft warm studio light, tactile sculpted miniature photography, front three-quarter view, transparent background, no text, no ground plane, entire object centered."
+ },
+ "images/tt_v5_fountain.webp": {
+  "subtype": "object",
+  "prompt": "One isolated luxury miniature toy diorama accessory: tiny round cream ceramic garden fountain with turquoise water and central sculpted spout. Soft warm studio light, tactile sculpted miniature photography, front three-quarter view, transparent background, no text, no ground plane, entire object centered."
+ }
+}
